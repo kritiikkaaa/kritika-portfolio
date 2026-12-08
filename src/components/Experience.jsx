@@ -3,7 +3,7 @@ import SectionHeading from "./SectionHeading";
 
 const experiences = [
   {
-    title: "Data Analyst Intern",
+    title: "Data Analyst",
     company: "Infotact Solutions",
     period: "Nov 2026 — Present",
     points: [
