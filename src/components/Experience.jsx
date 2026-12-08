@@ -3,6 +3,17 @@ import SectionHeading from "./SectionHeading";
 
 const experiences = [
   {
+    title: "Data Analyst Intern",
+    company: "Infotact Solutions",
+    period: "Nov 2026 — Present",
+    points: [
+      "Currently working on AtmoSync: Micro-Climate Arbitrage Analytics, a supply chain analytics project focused on perishable commodities.",
+      "Analyzing temperature, humidity, and container health data to identify spoilage risks and estimate remaining shelf life.",
+      "Developing interactive dashboards and data-driven insights to support shipment rerouting, market comparison, and business decision-making.",
+      "Applying data preprocessing, exploratory data analysis, and predictive analytics to optimize supply chain efficiency and minimize potential losses.",
+    ],
+  },
+  {
     title: "Graphic Designer",
     company: "Alexa Developers Community, CU",
     period: "Aug 2025 — Present",
