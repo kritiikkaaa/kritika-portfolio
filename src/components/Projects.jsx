@@ -16,19 +16,7 @@ const projects = [
     demo: "https://news-scraper-kritikkaa.vercel.app/",
     github: "https://github.com/kritiikkaaa/NewsScrapper",
   },
-  {
-    featured: true,
-    title: "YouTube Comment Sentiment Analyzer",
-    highlights: [
-      "Built a Flask-based NLP application to extract YouTube comments using the YouTube Data API.",
-      "Classified feedback as Positive, Negative, or Neutral with a machine learning approach.",
-      "Focused on making sentiment insights accessible and easy to interpret.",
-    ],
-    tags: ["Flask", "NLP", "Machine Learning"],
-    image: `${basePath}images/projects/sentiment.png`,
-    demo: "https://youtube-comment-sentiment-yt.vercel.app/",
-    github: "https://github.com/kritiikkaaa/youtube-comment-sentiment",
-  },
+  ,
   {
     title: "Fake News Detection App",
     highlights: [
@@ -52,6 +40,19 @@ const projects = [
     image: `${basePath}images/projects/lms.png`,
     demo: "https://kritiikkaaa.github.io/Online-Learning-Management-System/",
     github: "https://github.com/kritiikkaaa/Online-Learning-Management-System",
+  },
+  {
+    featured: true,
+    title: "YouTube Comment Sentiment Analyzer",
+    highlights: [
+      "Built a Flask-based NLP application to extract YouTube comments using the YouTube Data API.",
+      "Classified feedback as Positive, Negative, or Neutral with a machine learning approach.",
+      "Focused on making sentiment insights accessible and easy to interpret.",
+    ],
+    tags: ["Flask", "NLP", "Machine Learning"],
+    image: `${basePath}images/projects/sentiment.png`,
+    demo: "https://youtube-comment-sentiment-yt.vercel.app/",
+    github: "https://github.com/kritiikkaaa/youtube-comment-sentiment",
   },
 ];
 
