@@ -5,6 +5,18 @@ const basePath = import.meta.env.BASE_URL;
 
 const projects = [
   {
+    title: "News Scraper",
+    highlights: [
+      "Built a Python application to fetch the latest news articles from Hacker News.",
+      "Extracted article titles and complete content automatically.",
+      "Generated downloadable PDF reports for offline reading and sharing.",
+    ],
+    tags: ["Python", "Web Scraping", "Automation", "PDF Generation"],
+    image: `${basePath}images/projects/news-scraper.png`,
+    demo: "https://news-scraper-kritikkaa.vercel.app/",
+    github: "https://github.com/kritiikkaaa/NewsScrapper",
+  },
+  {
     featured: true,
     title: "YouTube Comment Sentiment Analyzer",
     highlights: [
@@ -28,18 +40,6 @@ const projects = [
     image: `${basePath}images/projects/news.png`,
     demo: "https://fake-news-app-kritikkaa.vercel.app/",
     github: "https://github.com/kritiikkaaa/FakeNewsApp",
-  },
-  {
-    title: "News Scraper",
-    highlights: [
-      "Built a Python application to fetch the latest news articles from Hacker News.",
-      "Extracted article titles and complete content automatically.",
-      "Generated downloadable PDF reports for offline reading and sharing.",
-    ],
-    tags: ["Python", "Web Scraping", "Automation", "PDF Generation"],
-    image: `${basePath}images/projects/news-scraper.png`,
-    demo: "https://news-scraper-kritikkaa.vercel.app/",
-    github: "https://github.com/kritiikkaaa/NewsScrapper",
   },
   {
     title: "Online Learning Management System",
