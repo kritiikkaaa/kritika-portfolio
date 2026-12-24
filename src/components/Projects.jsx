@@ -6,7 +6,7 @@ const basePath = import.meta.env.BASE_URL;
 const projects = [
   {
     featured: true,
-    title: "YouTube Comment Sentiment Analyzer",
+    title: "SentiTube - YouTube Comment Sentiment Analyser",
     highlights: [
       "Built a Flask-based NLP application to extract YouTube comments using the YouTube Data API.",
       "Classified feedback as Positive, Negative, or Neutral with a machine learning approach.",
