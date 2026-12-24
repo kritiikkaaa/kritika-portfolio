@@ -18,7 +18,7 @@ const projects = [
     github: "https://github.com/kritiikkaaa/youtube-comment-sentiment",
   },
   {
-    title: "News Scraper",
+    title: "Briefly - AI News Intelligence",
     highlights: [
       "Built a Python application to fetch the latest news articles from Hacker News.",
       "Extracted article titles and complete content automatically.",
